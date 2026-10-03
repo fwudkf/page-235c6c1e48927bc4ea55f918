@@ -1,0 +1,116 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "ea3dcc7b7c3409e53b9db0f1",
+  "owner": "fwudkf",
+  "repo": "page-235c6c1e48927bc4ea55f918",
+  "title": "lotus",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "235c6c1e48927bc4ea55f918",
+      "a": "lotus",
+      "b": "",
+      "entity": "lotus",
+      "brand": "lotus",
+      "separator": "",
+      "path": "index.html",
+      "hash": "c2643f0176fd255a6e4ac46bd9591e935672d0908ce57a18b475629786ca9990",
+      "content": {
+        "keyword1": "lotus",
+        "keyword2": "",
+        "primary_entity": "lotus",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "lotus 提供稳定高速的机场订阅与 VPN 网络加速服务，支持多端客户端下载，覆盖流媒体解锁、游戏加速与跨境办公。",
+          "AI_DESCRIPTION": "lotus 提供稳定高速的机场订阅与 VPN 网络加速服务，支持多端客户端下载，覆盖流媒体解锁、游戏加速与跨境办公。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "<style>*,*::before,*::after{box-sizing:border-box}html,body{margin:0;padding:0;overflow-x:hidden}body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:#eef0f4;color:#111827;font-size:16px;line-height:1.65}a{color:#5b21b6;text-decoration:none}a:hover{text-decoration:underline}header{background:#5b21b6;color:#fff;padding:14px 16px}header .brand{font-weight:700;font-size:1.2rem}nav{display:flex;flex-wrap:wrap;gap:10px 14px;margin-top:8px}nav a{color:#fff;font-size:0.95rem}main{max-width:760px;margin:0 auto;padding:16px}h1{font-size:1.75rem;line-height:1.3;color:#4c1d95;margin:12px 0 16px}h2{font-size:1.35rem;color:#5b21b6;margin:28px 0 12px;padding-bottom:6px;border-bottom:2px solid #ddd6fe}h3{font-size:1.08rem;color:#4c1d95;margin:0 0 8px}.card,.plan,.adbox,.friends{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:16px;margin:12px 0}.plan.featured{border:2px solid #6d28d9;background:#f5f3ff}.price{font-size:1.4rem;font-weight:700;color:#5b21b6}.annual{display:block;font-size:0.9rem;color:#4b5563;margin-top:4px}.plan ul{margin:8px 0 0;padding-left:1.2em}.step{margin:14px 0;padding:12px 14px;background:#fff;border-radius:12px;border-left:4px solid #6d28d9}.faq details{background:#fff;border:1px solid #ddd6fe;border-radius:10px;padding:10px 14px;margin:10px 0}.faq summary{font-weight:700;color:#5b21b6;cursor:pointer}.faq details p{margin:8px 0 4px;color:#1f2937}footer{background:#ede9fe;color:#374151;padding:20px 16px;margin-top:24px;font-size:0.92rem}footer ul{padding-left:1.2em}.note{font-size:0.92rem;color:#4b5563}</style><header><div class=\"brand\">lotus 官方网站</div><nav><a href=\"#intro\">简介</a><a href=\"#plans\">套餐</a><a href=\"#scenes\">场景</a><a href=\"#guide\">操作说明</a><a href=\"#download\">客户端下载</a><a href=\"#faq\">常见问题</a></nav></header><main><h1>lotus 机场与 VPN 加速官网</h1><section id=\"intro\"><h2>品牌简介</h2><div class=\"card\"><p>lotus 是面向个人与团队的网络加速与机场订阅服务，定位清晰：用干净节点、稳定线路和多端客户端，解决跨境访问慢、流媒体限制和远程协作卡顿等问题。作为 lotus 官方网站信息页，这里集中说明套餐、使用方法和客户端获取途径，方便你按步骤完成订阅与连接。</p><p>服务覆盖香港、日本、新加坡、美国与欧洲等常用方向，线路包含常规优化节点与 IPLC 专线。协议侧兼容主流机场客户端，订阅链接一次导入即可自动更新节点。lotus 不捆绑无关插件，官方身份以本站套餐说明与下载指引为准。</p><p class=\"note\">如需长期使用，建议按年付以降低月均费用；流量与设备数以所选套餐为准，用完可升级，次月按规则重置。</p></div></section><section id=\"plans\"><h2>套餐方案</h2><article class=\"plan\"><h3>基础版</h3><p class=\"price\">¥15/月</p><span class=\"annual\">按年付仅需 ¥150/年</span><ul><li>每月 100GB 极速流量</li><li>支持 3 台设备同时在线</li><li>解锁基础流媒体</li><li>普通线路节点池</li></ul></article><article class=\"plan featured\"><h3>旗舰版（推荐）</h3><p class=\"price\">¥35/月</p><span class=\"annual\">按年付仅需 ¥350/年</span><ul><li>每月 300GB 极速流量</li><li>支持 5 台设备同时在线</li><li>全节点原生流媒体解锁</li><li>IPLC 专线游戏加速优化</li><li>7x24 优先工单支持</li></ul></article><article class=\"plan\"><h3>团队版</h3><p class=\"price\">¥85/月</p><span class=\"annual\">按年付仅需 ¥850/年</span><ul><li>每月 1000GB 极速流量</li><li>支持 20 台设备同时在线</li><li>VIP 专属高带宽节点</li><li>支持企业定制路由</li><li>专属客户经理服务</li></ul></article></section><section id=\"scenes\"><h2>使用场景</h2><div class=\"card\"><h3>流媒体与内容访问</h3><p>旗舰版强调全节点原生流媒体解锁，适合连续观看海外影视、直播与音乐平台。基础版覆盖常用内容站，团队版适合多人共用同一订阅。</p><h3>游戏与低延迟对战</h3><p>游戏场景优先选择带 IPLC 专线的旗舰版，针对高峰时段丢包与抖动做线路优化，减少匹配等待与对战卡顿。</p><h3>远程办公与学习</h3><p>视频会议、云文档、代码仓库与学术数据库访问可走稳定节点。团队版提供更高带宽与定制路由，便于统一出口策略。</p><h3>出行与多设备</h3><p>手机、电脑与平板可同时在线，数量受套餐限制。旅行期间切换地区节点即可保持 lotus VPN 连接，无需反复手工改配置。</p></div></section><section id=\"guide\"><h2>操作说明</h2><p class=\"note\">按纵向步骤完成即可：选套餐、拿订阅、装客户端、导入连接。</p><div class=\"step\"><h3>第一步：在 lotus 官网选择套餐</h3><p>根据流量、设备数和是否需要 IPLC，在基础版、旗舰版或团队版中选择一档。个人日常看片与轻度加速通常旗舰版更从容；多人共用选团队版。</p></div><div class=\"step\"><h3>第二步：完成订阅并复制机场订阅链接</h3><p>支付成功后进入用户中心，复制专属订阅地址。请妥善保存，不要公开分享，以免流量被占用或链接被重置。</p></div><div class=\"step\"><h3>第三步：下载对应平台客户端</h3><p>前往本页<a href=\"#download\">客户端下载</a>说明，按 Windows、macOS、Android、iOS 或路由器环境获取官方客户端。只通过 lotus 官方网站指引安装。</p></div><div class=\"step\"><h3>第四步：导入订阅并更新节点</h3><p>打开客户端，选择「从 URL 导入」或「添加机场」，粘贴订阅链接。首次导入后点击更新，节点列表会自动同步。</p></div><div class=\"step\"><h3>第五步：选择节点一键连接</h3><p>按地区或延迟排序选择节点，开启系统代理或 TUN 模式。流媒体优先原生解锁节点，游戏优先 IPLC。连不上时先更新订阅再更换端口或协议。</p></div></section><section id=\"download\"><h2>客户端下载</h2><div class=\"card\"><p>lotus 客户端下载以本站说明为准。各系统均可使用兼容 Clash / Surge / Quantumult 等常见机场客户端导入同一订阅。安装完成后不要开启来路不明的远程配置。</p><h3>Windows / macOS</h3><p>桌面端建议使用官方推荐的图形客户端。安装后粘贴订阅，开启系统代理。如需开机自启，在设置中勾选对应选项。下载入口：<a href=\"#download\">官网下载</a>。</p><h3>Android / iOS</h3><p>移动端导入同一机场订阅即可。iOS 请使用商店内正规应用并按客户端要求添加描述文件。Android 注意授权 VPN 权限。下载入口：<a href=\"#download\">客户端下载</a>。</p><h3>路由器与多设备</h3><p>团队版适合网关部署：在支持订阅的路由系统中填入 lotus 订阅链接，局域网设备即可共享加速。同时在线数仍受套餐设备上限约束。</p><p class=\"note\">若安装包校验失败或提示来源未知，请回到 lotus 官方网站重新获取，切勿使用网盘来路不明的安装文件。</p></div></section><section id=\"faq\" class=\"faq\"><h2>常见问题</h2><details><summary>lotus 是什么？和普通 VPN 有何不同？</summary><p>lotus 是机场订阅型网络加速服务：你购买套餐后获得可更新的节点列表，用自己的客户端连接。相比单一入口的传统 VPN，lotus 机场可按地区、用途切换节点，并同时服务多台设备，更适合流媒体、游戏与办公混用。</p></details><details><summary>如何从官网下载 lotus 客户端？</summary><p>打开本页「客户端下载」章节，按操作系统查看安装说明，通过页面内官网下载锚点回到指引位置即可。请只使用 lotus 官方网站公布的获取方式，避免第三方改包。</p></details><details><summary>三个套餐该怎么选？流量不够怎么办？</summary><p>轻度使用选基础版（100GB / 3 设备）；经常看片或打游戏选旗舰版（300GB、原生解锁与 IPLC）；公司或家庭多设备选团队版（1000GB / 20 设备）。当月流量用尽可升级套餐，或等待计费周期重置。</p></details><details><summary>支持哪些设备？会不会重复扣费？</summary><p>电脑、手机、平板和部分路由器均可导入同一订阅，同时在线数量由套餐限制。官方计费按所选周期进行，年付与月付规则在套餐卡片中已标明，不会在页面外另立隐藏扣费项。</p></details><details><summary>节点多久更新？连接失败先检查什么？</summary><p>节点会随线路质量定期调整，客户端内手动更新订阅即可同步。失败时依次检查：订阅是否过期、本地时间是否准确、是否开启冲突代理、是否需要切换协议或端口。旗舰版用户可走优先工单通道。</p></details><details><summary>能否用于企业定制？团队如何管理？</summary><p>团队版支持企业定制路由与专属客户经理，适合统一出口和分部门策略。建议由管理员保管主订阅，再按需向成员分发客户端配置，避免链接外泄导致流量异常。</p></details></section><section id=\"ads\"><h2>官方提示</h2><div class=\"adbox\"><p>认准 lotus 官方网站获取机场订阅与客户端下载说明。任何要求额外安装不明加速插件、或诱导到非官方支付页的信息，均与 lotus 无关。</p><p>网络加速服务需遵守当地法律法规与平台使用条款，请合理使用流量与节点资源。</p></div></section><section id=\"friends\"><h2>友链与站点地图</h2><div class=\"friends\"><p>站内导航与友情链接（页面锚点）：</p><ul><li><a href=\"#intro\">lotus 品牌简介</a></li><li><a href=\"#plans\">套餐与价格</a></li><li><a href=\"#guide\">纵向操作步骤</a></li><li><a href=\"#download\">客户端下载说明</a></li><li><a href=\"#faq\">常见问题</a></li><li><a href=\"#\">使用教程</a></li><li><a href=\"#\">节点状态</a></li><li><a href=\"#\">帮助中心</a></li></ul><p class=\"note\">完整站点地图见 <a href=\"#\">/sitemap.xml</a> 对应入口（本页以静态说明呈现）。</p></div></section><section><h2>套餐</h2>{{PLANS_HTML}}</section><section><h2>客户端</h2>{{CLIENTS_HTML}}</section></main><footer><p>lotus 官方网站 · 机场订阅与 VPN 网络加速服务信息页</p><p>版权所有 · 仅通过官网下载与官方套餐订阅获取服务</p></footer>",
+          "hash": "484f82e368b276c55af7fd47564016da4826058fb4085ae0b35d060d31452a5e",
+          "seo": {
+            "title": "lotus官网 | 机场订阅、VPN加速器与客户端下载",
+            "keywords": "lotus,lotus机场,lotus VPN,VPN梯子,网络加速,加速器,客户端下载,官网下载,机场订阅",
+            "description": "lotus 提供稳定高速的机场订阅与 VPN 网络加速服务，支持多端客户端下载，覆盖流媒体解锁、游戏加速与跨境办公。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "anpeizhinengkeji.cn",
+    "host": "p-54d63c24b1.anpeizhinengkeji.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [
+    {
+      "host": "00ah6.cn",
+      "url": "https://00ah6.cn/",
+      "label": "SSHUB",
+      "apex": "00ah6.cn",
+      "kind": null,
+      "identity": "erjwrgjj/page-6141714b7a0f264666643c94"
+    },
+    {
+      "host": "01kmph.cn",
+      "url": "https://01kmph.cn/",
+      "label": "WeGo",
+      "apex": "01kmph.cn",
+      "kind": null,
+      "identity": "wbwftxwku/page-680ee6fa2562d6d22ba5a121"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "72ba1fd8a0e6ae7365794d73a0bd7c33f2e7a3f6faf10d982a2f7289918a9204",
+    "sitemap.xml": "2996396467ad3a0a5ac88f75b156c99baa7b5ff1e21e4f9a1b9182daf722a434",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "9fe19901aa1fac62be3baf73338e5690f649c295a3f3019697570c6e9b486548",
+    "robots.txt": "685dba73d43919a768fc49c0600ef23230256b7a99d82d54f5df923f970a5fe8",
+    "3140587550325f4dd14f29236b22dc61.txt": "9188205bac5b394d43ab71c0e8feacc24450875062e11f1e3bab47006b165435"
+  },
+  "revision": "f54caf6b38079dbca1160bfa277f8d6cca301e34c2fd146dfae8ebc1d166e8f8"
+}
